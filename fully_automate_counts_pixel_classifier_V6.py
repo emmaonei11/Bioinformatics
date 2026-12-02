@@ -38,10 +38,10 @@ import numpy as np
 # =====================================================================
 # CONFIG
 # =====================================================================
-QUPATH_EXE = r"/Applications/QuPath-0.7.0-arm64.app/Contents/MacOS/QuPath-0.7.0-arm64"
-IMAGE_DIR  = Path(r"/Volumes/DATA/DBC/UBCN/ENDOCRIN/SPATIAL_data/CosMx/Emma/2026-10-21_OME_TIFs_and_automated_scoring/8A/COMBINED_OME_TIFs")
-CSV_DIR    = Path(r"/Volumes/DATA/DBC/UBCN/ENDOCRIN/SPATIAL_data/CosMx/Emma/2026-10-21_OME_TIFs_and_automated_scoring/8A/CellStatsDir/8A")
-OUTPUT_DIR = Path(r"/Volumes/DATA/DBC/UBCN/ENDOCRIN/SPATIAL_data/CosMx/Emma/2026-10-21_OME_TIFs_and_automated_scoring/8A/pixel_classifier_tests/V6")
+QUPATH_EXE = r"{insert}"
+IMAGE_DIR  = Path(r"{insert}")
+CSV_DIR    = Path(r"{insert}")
+OUTPUT_DIR = Path(r"{insert}")
 
 # How to match an image to its boundary CSV: grab the FOV token from the image
 # name, then fill it into the template. e.g. image "..._F00002.ome.tif" -> CellBoundaries_F00002.csv
